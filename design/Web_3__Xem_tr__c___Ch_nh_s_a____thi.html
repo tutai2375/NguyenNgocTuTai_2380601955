@@ -1,0 +1,386 @@
+<!DOCTYPE html><html lang="vi"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Xem trước &amp; Chỉnh sửa Đề thi — TOEIC Studio</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="68d5e344d5e7de25===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#1E3A8A',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#EFF6FF',
+        'on-primary-container': '#1E3A8A',
+        'interactive': '#2563EB',
+        'on-interactive': '#FFFFFF',
+        'interactive-container': '#EFF6FF',
+        'on-interactive-container': '#1D4ED8',
+        'success': '#10B981',
+        'on-success': '#022C22',
+        'success-solid': '#059669',
+        'on-success-solid': '#1C1C1C',
+        'success-container': '#ECFDF5',
+        'on-success-container': '#047857',
+        'warning': '#F59E0B',
+        'on-warning': '#451A03',
+        'warning-container': '#FFFBEB',
+        'on-warning-container': '#B45309',
+        'error': '#EF4444',
+        'on-error': '#3C0909',
+        'error-solid': '#DC2626',
+        'on-error-solid': '#FFFFFF',
+        'error-container': '#FEF2F2',
+        'on-error-container': '#B91C1C',
+        'neutral': '#64748B',
+        'on-neutral': '#FFFFFF',
+        'neutral-container': '#F1F5F9',
+        'on-neutral-container': '#334155',
+        'background': '#F8FAFC',
+        'on-background': '#0F172A',
+        'surface': '#FFFFFF',
+        'on-surface': '#0F172A',
+        'surface-variant': '#F1F5F9',
+        'on-surface-variant': '#475569',
+        'outline': '#94A3B8',
+        'outline-variant': '#E2E8F0',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        '2xl': '32px',
+        '3xl': '48px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'timer': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'timer-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-background text-on-background font-body min-h-screen flex flex-col">
+
+  <!-- Thanh công cụ cố định trên cùng -->
+  <header class="sticky top-0 z-20 h-16 bg-surface border-b border-outline-variant px-2xl flex items-center justify-between gap-lg">
+    <div class="flex items-center gap-lg min-w-0">
+      <a href="../web-exam-list/QuanLyDeThi.html" class="inline-flex items-center gap-xs px-md py-sm rounded-md border border-outline-variant bg-surface text-on-surface hover:bg-surface-variant font-label text-label-md shrink-0">
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_back</span>
+        <span>Quay lại</span>
+      </a>
+      <div class="min-w-0">
+        <h1 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface truncate">Đề thi TOEIC Reading số 01</h1>
+      </div>
+    </div>
+
+    <!-- Tab lọc theo phần -->
+    <nav class="flex items-center gap-xs bg-background p-xs rounded-md border border-outline-variant" aria-label="Lọc theo phần thi">
+      <button type="button" class="px-md py-xs rounded-sm bg-primary text-on-primary font-label text-label-md">Tất cả (100)</button>
+      <button type="button" class="px-md py-xs rounded-sm text-on-surface-variant hover:text-on-surface font-label text-label-md">Part 5 (30)</button>
+      <button type="button" class="px-md py-xs rounded-sm text-on-surface-variant hover:text-on-surface font-label text-label-md">Part 6 (16)</button>
+      <button type="button" class="px-md py-xs rounded-sm text-on-surface-variant hover:text-on-surface font-label text-label-md">Part 7 (54)</button>
+    </nav>
+
+    <!-- Hành động lưu & xuất bản -->
+    <div class="flex items-center gap-md shrink-0">
+      <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center gap-xs px-lg py-sm min-h-[40px] rounded-md bg-surface border border-outline-variant text-on-surface hover:bg-surface-variant font-label text-label-lg">
+        <span data-design-text-token="label-lg">Lưu thay đổi</span>
+      </button>
+      <button type="button" class="inline-flex items-center gap-xs px-lg py-sm min-h-[40px] rounded-md bg-success text-on-success font-label text-label-lg font-semibold shadow-sm">
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">publish</span>
+        <span data-design-text-token="label-lg">Xuất bản đề thi</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Bố cục chính: Thanh điều hướng câu hỏi bên trái + Khu vực nội dung 2 cấp độ -->
+  <div class="flex-1 flex max-w-[1440px] w-full mx-auto">
+    <!-- Thanh điều hướng nhỏ bên trái: Lưới số 101–200 -->
+    <aside class="w-72 shrink-0 bg-surface border-r border-outline-variant p-lg flex flex-col gap-lg">
+      <div>
+        <h2 data-design-text-token="title-sm" class="font-title text-title-sm text-on-surface">Điều hướng nhanh (101–200)</h2>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant mt-xs">Nhấp vào số câu để rà soát nội dung.</p>
+      </div>
+
+      <!-- Part 5 -->
+      <div class="flex flex-col gap-sm">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Part 5 (101–130)</span>
+        <div class="grid grid-cols-5 gap-xs tabular-nums">
+          <a href="#q101" class="h-8 rounded-sm bg-interactive text-on-interactive font-label text-label-sm flex items-center justify-center">101</a>
+          <a href="#q102" class="h-8 rounded-sm bg-surface-variant text-on-surface font-label text-label-sm flex items-center justify-center hover:bg-primary-container">102</a>
+          <a href="#q103" class="h-8 rounded-sm bg-surface-variant text-on-surface font-label text-label-sm flex items-center justify-center hover:bg-primary-container">103</a>
+          <a href="#q104" class="h-8 rounded-sm bg-surface-variant text-on-surface font-label text-label-sm flex items-center justify-center hover:bg-primary-container">104</a>
+          <a href="#q105" class="h-8 rounded-sm bg-surface-variant text-on-surface font-label text-label-sm flex items-center justify-center hover:bg-primary-container">105</a>
+          <a href="#q106" class="h-8 rounded-sm bg-surface-variant text-on-surface font-label text-label-sm flex items-center justify-center hover:bg-primary-container">106</a>
+          <a href="#q107" class="h-8 rounded-sm bg-surface-variant text-on-surface font-label text-label-sm flex items-center justify-center hover:bg-primary-container">107</a>
+          <a href="#q108" class="h-8 rounded-sm bg-surface-variant text-on-surface font-label text-label-sm flex items-center justify-center hover:bg-primary-container">108</a>
+          <a href="#q109" class="h-8 rounded-sm bg-surface-variant text-on-surface font-label text-label-sm flex items-center justify-center hover:bg-primary-container">109</a>
+          <a href="#q110" class="h-8 rounded-sm bg-surface-variant text-on-surface font-label text-label-sm flex items-center justify-center hover:bg-primary-container">110</a>
+        </div>
+      </div>
+
+      <!-- Part 6 -->
+      <div class="flex flex-col gap-sm">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Part 6 (131–146)</span>
+        <div class="grid grid-cols-5 gap-xs tabular-nums">
+          <a href="#group-131-134" class="h-8 rounded-sm bg-primary-container text-on-primary-container border border-interactive font-label text-label-sm flex items-center justify-center">131</a>
+          <a href="#group-131-134" class="h-8 rounded-sm bg-primary-container text-on-primary-container font-label text-label-sm flex items-center justify-center">132</a>
+          <a href="#group-131-134" class="h-8 rounded-sm bg-primary-container text-on-primary-container font-label text-label-sm flex items-center justify-center">133</a>
+          <a href="#group-131-134" class="h-8 rounded-sm bg-primary-container text-on-primary-container font-label text-label-sm flex items-center justify-center">134</a>
+          <a href="#q135" class="h-8 rounded-sm bg-surface-variant text-on-surface font-label text-label-sm flex items-center justify-center">135</a>
+          <a href="#q136" class="h-8 rounded-sm bg-surface-variant text-on-surface font-label text-label-sm flex items-center justify-center">136</a>
+          <a href="#q137" class="h-8 rounded-sm bg-surface-variant text-on-surface font-label text-label-sm flex items-center justify-center">137</a>
+          <a href="#q138" class="h-8 rounded-sm bg-surface-variant text-on-surface font-label text-label-sm flex items-center justify-center">138</a>
+        </div>
+      </div>
+
+      <!-- Part 7 -->
+      <div class="flex flex-col gap-sm">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Part 7 (147–200)</span>
+        <div class="grid grid-cols-5 gap-xs tabular-nums">
+          <a href="#q147" class="h-8 rounded-sm bg-surface-variant text-on-surface font-label text-label-sm flex items-center justify-center">147</a>
+          <a href="#q148" class="h-8 rounded-sm bg-surface-variant text-on-surface font-label text-label-sm flex items-center justify-center">148</a>
+          <a href="#q149" class="h-8 rounded-sm bg-surface-variant text-on-surface font-label text-label-sm flex items-center justify-center">149</a>
+          <a href="#q150" class="h-8 rounded-sm bg-surface-variant text-on-surface font-label text-label-sm flex items-center justify-center">150</a>
+          <a href="#q151" class="h-8 rounded-sm bg-surface-variant text-on-surface font-label text-label-sm flex items-center justify-center">151</a>
+          <a href="#q152" class="h-8 rounded-sm bg-surface-variant text-on-surface font-label text-label-sm flex items-center justify-center">152</a>
+          <a href="#q153" class="h-8 rounded-sm bg-surface-variant text-on-surface font-label text-label-sm flex items-center justify-center">153</a>
+          <a href="#q154" class="h-8 rounded-sm bg-surface-variant text-on-surface font-label text-label-sm flex items-center justify-center">154</a>
+          <a href="#q155" class="h-8 rounded-sm bg-surface-variant text-on-surface font-label text-label-sm flex items-center justify-center">155</a>
+          <a href="#q156" class="h-8 rounded-sm bg-surface-variant text-on-surface font-label text-label-sm flex items-center justify-center">156</a>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Khu vực nội dung chính -->
+    <main class="flex-1 p-2xl flex flex-col gap-xl min-w-0">
+      <!-- Thẻ 1: Cấp độ 1 (Part 5 - Câu hỏi độc lập) -->
+      <article id="q101" class="bg-surface border border-outline-variant rounded-md p-xl shadow-sm flex flex-col gap-lg">
+        <header class="flex flex-wrap items-center justify-between gap-md pb-md border-b border-outline-variant">
+          <div class="flex flex-wrap items-center gap-md">
+            <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Câu 101 • Part 5 (Câu hỏi độc lập)</h2>
+            <span class="inline-flex items-center gap-xs px-sm py-xs rounded-full bg-primary-container text-on-primary-container font-label text-label-sm">
+              <span class="material-symbols-outlined text-[14px]" aria-hidden="true">shuffle</span>
+              Hoán vị câu hỏi
+            </span>
+            <span class="inline-flex items-center gap-xs px-sm py-xs rounded-full bg-primary-container text-on-primary-container font-label text-label-sm">
+              <span class="material-symbols-outlined text-[14px]" aria-hidden="true">swap_vert</span>
+              Hoán vị đáp án
+            </span>
+          </div>
+          <button type="button" class="inline-flex items-center gap-xs px-md py-sm rounded-md border border-outline-variant bg-surface text-on-surface hover:bg-surface-variant font-label text-label-md">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">edit</span>
+            <span>Chỉnh sửa</span>
+          </button>
+        </header>
+
+        <!-- Ô nhập chỉnh sửa câu hỏi -->
+        <div class="flex flex-col gap-xs">
+          <label for="input-q101" data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">Nội dung câu hỏi (Tiếng Anh học thuật)</label>
+          <input id="input-q101" type="text" value="Ms. Durkin asked for volunteers to help _____ with the employee fitness program." class="w-full px-lg py-md rounded-md border border-outline-variant bg-background text-on-surface font-body text-body-lg focus:border-interactive focus:ring-1 focus:ring-interactive">
+        </div>
+
+        <!-- 4 dòng đáp án -->
+        <div class="grid grid-cols-2 gap-md">
+          <div class="flex items-center gap-md px-lg py-md rounded-md border border-outline-variant bg-surface">
+            <span class="w-7 h-7 rounded-full bg-surface-variant text-on-surface-variant font-label text-label-md flex items-center justify-center shrink-0">A</span>
+            <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">she</span>
+          </div>
+          <div class="flex items-center justify-between gap-md px-lg py-md rounded-md border border-success bg-success-container">
+            <div class="flex items-center gap-md">
+              <span class="w-7 h-7 rounded-full bg-success text-on-success font-label text-label-md flex items-center justify-center shrink-0">B</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-on-success-container font-semibold">her</span>
+            </div>
+            <span class="inline-flex items-center gap-xs px-sm py-xs rounded-full bg-surface text-on-success-container font-label text-label-sm">
+              <span class="material-symbols-outlined text-[14px]" aria-hidden="true">check_circle</span>
+              Đáp án đúng
+            </span>
+          </div>
+          <div class="flex items-center gap-md px-lg py-md rounded-md border border-outline-variant bg-surface">
+            <span class="w-7 h-7 rounded-full bg-surface-variant text-on-surface-variant font-label text-label-md flex items-center justify-center shrink-0">C</span>
+            <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">hers</span>
+          </div>
+          <div class="flex items-center gap-md px-lg py-md rounded-md border border-outline-variant bg-surface">
+            <span class="w-7 h-7 rounded-full bg-surface-variant text-on-surface-variant font-label text-label-md flex items-center justify-center shrink-0">D</span>
+            <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">herself</span>
+          </div>
+        </div>
+
+        <!-- Khung gợi ý đóng mở -->
+        <details open class="rounded-md bg-interactive-container border border-interactive/30 p-lg">
+          <summary class="cursor-pointer font-label text-label-lg text-on-interactive-container flex items-center gap-sm">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">lightbulb</span>
+            <span>Gợi ý / Giải thích đáp án</span>
+          </summary>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface mt-sm">
+            Sau động từ &#34;help&#34; cần một đại từ tân ngữ (object pronoun). Vì chủ ngữ là &#34;Ms. Durkin&#34; nên đáp án đúng là <strong>(B) her</strong>.
+          </p>
+        </details>
+      </article>
+
+      <!-- Thẻ 2: Cấp độ 2 (Part 6 & Part 7 - Nhóm câu hỏi theo đoạn văn / hình ảnh) -->
+      <article id="group-131-134" class="bg-surface border border-outline-variant rounded-md p-xl shadow-sm flex flex-col gap-lg">
+        <header class="flex flex-wrap items-center justify-between gap-md pb-md border-b border-outline-variant">
+          <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Nhóm câu 131–134 • Part 6 (Đoạn văn quảng cáo)</h2>
+          <button type="button" class="inline-flex items-center gap-xs px-md py-sm rounded-md border border-outline-variant bg-surface text-on-surface hover:bg-surface-variant font-label text-label-md">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">edit_document</span>
+            <span>Chỉnh sửa bài đọc</span>
+          </button>
+        </header>
+
+        <!-- Bố cục chia đôi 2 cột -->
+        <div class="grid grid-cols-12 gap-xl items-start">
+          <!-- Cột trái: Nội dung bài đọc & ảnh đính kèm -->
+          <div class="col-span-6 flex flex-col gap-lg bg-background border border-outline-variant rounded-md p-xl">
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant italic">
+              Questions 131–134 refer to the following advertisement.
+            </p>
+            <div class="font-body text-body-md text-on-surface leading-relaxed flex flex-col gap-md">
+              <p>
+                With Global Strength Gym&#39;s 30-day trial period, there has never been a better time to join! Take advantage of our free pass to test out our world-class facilities at
+                <span class="inline-flex items-center px-sm py-0.5 rounded-sm bg-interactive-container text-on-interactive-container font-label text-label-sm font-semibold">[131]</span>
+                of our four downtown locations.
+              </p>
+              <p>
+                Our certified personal trainers have helped
+                <span class="inline-flex items-center px-sm py-0.5 rounded-sm bg-interactive-container text-on-interactive-container font-label text-label-sm font-semibold">[132]</span>
+                5,000 members achieve their fitness goals since we opened our first branch in 2018.
+              </p>
+              <p>
+                Members also receive complimentary access to group yoga and cycling classes.
+                <span class="inline-flex items-center px-sm py-0.5 rounded-sm bg-interactive-container text-on-interactive-container font-label text-label-sm font-semibold">[133]</span>.
+                Sign up before Friday to receive a complimentary fitness assessment and
+                <span class="inline-flex items-center px-sm py-0.5 rounded-sm bg-interactive-container text-on-interactive-container font-label text-label-sm font-semibold">[134]</span>
+                personalized workout plan.
+              </p>
+            </div>
+
+            <!-- Khung xem ảnh đính kèm bài đọc -->
+            <div class="rounded-md border border-outline-variant bg-surface p-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCLJ8dlaLHcah3q0s9mB3PKbKjWpbymRcQy-LMv9H43lzfIHE4tHyselFsWNiXNT_wgaZnWnuHshC4dNJCtug0PAG9j3aDdwuhmneDPR7T061RH_V2XMMYzC4LFFskpt_4kd0zFcIie3Hq8DPo3UqDi3yqH-m4oB1nSO_kw54ooSISXTa6Dnb_rOeH1WKI7xquNLO3ntn8ZWp8Bp2KzhFvaXyZLmyX_bPYjkAh5P5xx6byOhagSNixUfQ" alt="Hình ảnh minh họa Global Strength Gym" class="w-full h-44 object-cover rounded-sm" data-stitch-original-src="282774089610c3ad===../../images/gym_ad_preview.jpg">
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant mt-sm px-xs">Ảnh đính kèm bài đọc: global_strength_gym_ad.jpg</p>
+            </div>
+          </div>
+
+          <!-- Cột phải: Xếp dọc các câu hỏi phụ thuộc 131–134 -->
+          <div class="col-span-6 flex flex-col gap-md">
+            <!-- Câu 131 -->
+            <div class="p-lg rounded-md border border-outline-variant bg-surface flex flex-col gap-sm">
+              <div class="flex items-center justify-between">
+                <span data-design-text-token="title-sm" class="font-title text-title-sm text-on-surface">Câu 131</span>
+                <span class="font-label text-label-sm text-on-success-container bg-success-container px-sm py-xs rounded-full">Đáp án: (A)</span>
+              </div>
+              <div class="grid grid-cols-2 gap-sm">
+                <div class="px-md py-sm rounded-sm bg-success-container border border-success text-on-success-container font-body text-body-sm font-semibold">(A) any</div>
+                <div class="px-md py-sm rounded-sm bg-background border border-outline-variant text-on-surface font-body text-body-sm">(B) either</div>
+                <div class="px-md py-sm rounded-sm bg-background border border-outline-variant text-on-surface font-body text-body-sm">(C) neither</div>
+                <div class="px-md py-sm rounded-sm bg-background border border-outline-variant text-on-surface font-body text-body-sm">(D) both</div>
+              </div>
+            </div>
+
+            <!-- Câu 132 -->
+            <div class="p-lg rounded-md border border-outline-variant bg-surface flex flex-col gap-sm">
+              <div class="flex items-center justify-between">
+                <span data-design-text-token="title-sm" class="font-title text-title-sm text-on-surface">Câu 132</span>
+                <span class="font-label text-label-sm text-on-success-container bg-success-container px-sm py-xs rounded-full">Đáp án: (C)</span>
+              </div>
+              <div class="grid grid-cols-2 gap-sm">
+                <div class="px-md py-sm rounded-sm bg-background border border-outline-variant text-on-surface font-body text-body-sm">(A) across</div>
+                <div class="px-md py-sm rounded-sm bg-background border border-outline-variant text-on-surface font-body text-body-sm">(B) almost</div>
+                <div class="px-md py-sm rounded-sm bg-success-container border border-success text-on-success-container font-body text-body-sm font-semibold">(C) over</div>
+                <div class="px-md py-sm rounded-sm bg-background border border-outline-variant text-on-surface font-body text-body-sm">(D) until</div>
+              </div>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-interactive-container bg-interactive-container px-md py-sm rounded-sm">
+                Gợi ý: &#34;over 5,000 members&#34; = hơn 5.000 hội viên.
+              </p>
+            </div>
+
+            <!-- Câu 133 -->
+            <div class="p-lg rounded-md border border-outline-variant bg-surface flex flex-col gap-sm">
+              <div class="flex items-center justify-between">
+                <span data-design-text-token="title-sm" class="font-title text-title-sm text-on-surface">Câu 133</span>
+                <span class="font-label text-label-sm text-on-success-container bg-success-container px-sm py-xs rounded-full">Đáp án: (B)</span>
+              </div>
+              <div class="flex flex-col gap-xs">
+                <div class="px-md py-sm rounded-sm bg-background border border-outline-variant text-on-surface font-body text-body-sm">(A) Parking is available behind the building.</div>
+                <div class="px-md py-sm rounded-sm bg-success-container border border-success text-on-success-container font-body text-body-sm font-semibold">(B) Schedules are updated weekly on our Web site.</div>
+                <div class="px-md py-sm rounded-sm bg-background border border-outline-variant text-on-surface font-body text-body-sm">(C) The annual fee has recently decreased.</div>
+                <div class="px-md py-sm rounded-sm bg-background border border-outline-variant text-on-surface font-body text-body-sm">(D) Please bring your own towel and water bottle.</div>
+              </div>
+            </div>
+
+            <!-- Câu 134 -->
+            <div class="p-lg rounded-md border border-outline-variant bg-surface flex flex-col gap-sm">
+              <div class="flex items-center justify-between">
+                <span data-design-text-token="title-sm" class="font-title text-title-sm text-on-surface">Câu 134</span>
+                <span class="font-label text-label-sm text-on-success-container bg-success-container px-sm py-xs rounded-full">Đáp án: (A)</span>
+              </div>
+              <div class="grid grid-cols-2 gap-sm">
+                <div class="px-md py-sm rounded-sm bg-success-container border border-success text-on-success-container font-body text-body-sm font-semibold">(A) a</div>
+                <div class="px-md py-sm rounded-sm bg-background border border-outline-variant text-on-surface font-body text-body-sm">(B) an</div>
+                <div class="px-md py-sm rounded-sm bg-background border border-outline-variant text-on-surface font-body text-body-sm">(C) the</div>
+                <div class="px-md py-sm rounded-sm bg-background border border-outline-variant text-on-surface font-body text-body-sm">(D) some</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+    </main>
+  </div>
+
+
+
+</body></html>

@@ -1,0 +1,482 @@
+<!DOCTYPE html><html lang="vi"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quản lý Đề thi TOEIC Reading — TOEIC Studio</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="68d5e344d5e7de25===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#1E3A8A',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#EFF6FF',
+        'on-primary-container': '#1E3A8A',
+        'interactive': '#2563EB',
+        'on-interactive': '#FFFFFF',
+        'interactive-container': '#EFF6FF',
+        'on-interactive-container': '#1D4ED8',
+        'success': '#10B981',
+        'on-success': '#022C22',
+        'success-solid': '#059669',
+        'on-success-solid': '#1C1C1C',
+        'success-container': '#ECFDF5',
+        'on-success-container': '#047857',
+        'warning': '#F59E0B',
+        'on-warning': '#451A03',
+        'warning-container': '#FFFBEB',
+        'on-warning-container': '#B45309',
+        'error': '#EF4444',
+        'on-error': '#3C0909',
+        'error-solid': '#DC2626',
+        'on-error-solid': '#FFFFFF',
+        'error-container': '#FEF2F2',
+        'on-error-container': '#B91C1C',
+        'neutral': '#64748B',
+        'on-neutral': '#FFFFFF',
+        'neutral-container': '#F1F5F9',
+        'on-neutral-container': '#334155',
+        'background': '#F8FAFC',
+        'on-background': '#0F172A',
+        'surface': '#FFFFFF',
+        'on-surface': '#0F172A',
+        'surface-variant': '#F1F5F9',
+        'on-surface-variant': '#475569',
+        'outline': '#94A3B8',
+        'outline-variant': '#E2E8F0',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        '2xl': '32px',
+        '3xl': '48px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'timer': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'timer-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-background text-on-background font-body min-h-screen flex">
+
+  <!-- Sidebar cố định bên trái -->
+  <aside class="w-64 shrink-0 bg-surface border-r border-outline-variant min-h-screen flex flex-col justify-between">
+    <div>
+      <!-- Logo TOEIC Studio -->
+      <div class="h-16 px-xl border-b border-outline-variant flex items-center gap-md">
+        <div class="w-9 h-9 rounded-md bg-primary text-on-primary flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-[20px]">school</span>
+        </div>
+        <div>
+          <span data-design-text-token="title-md" class="font-title text-title-md text-primary block leading-tight">TOEIC Studio</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant block">Cổng Giảng viên</span>
+        </div>
+      </div>
+
+      <!-- 3 mục menu chính -->
+      <nav class="p-lg flex flex-col gap-xs" aria-label="Điều hướng chính">
+        <a href="QuanLyDeThi.html" class="flex items-center gap-md px-md py-md rounded-md bg-primary-container text-on-primary-container font-label text-label-lg font-semibold">
+          <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;">folder_open</span>
+          <span data-design-text-token="label-lg">Quản lý đề thi</span>
+        </a>
+        <a href="../web-word-import/NhapDeTuWord.html" class="flex items-center gap-md px-md py-md rounded-md text-on-surface-variant hover:bg-surface-variant hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]">upload_file</span>
+          <span data-design-text-token="label-lg">Nhập đề từ Word</span>
+        </a>
+        <a href="../web-analytics/ThongKePhanTich.html" class="flex items-center gap-md px-md py-md rounded-md text-on-surface-variant hover:bg-surface-variant hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]">bar_chart</span>
+          <span data-design-text-token="label-lg">Thống kê &amp; Phân tích</span>
+        </a>
+      </nav>
+    </div>
+
+    <div class="p-lg border-t border-outline-variant">
+      <div class="bg-background rounded-md p-md border border-outline-variant">
+        <p data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Học kỳ 1 • 2026–2027</p>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface mt-xs">Khoa Ngoại ngữ • ĐH Quốc gia</p>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Khung nội dung chính -->
+  <div class="flex-1 flex flex-col min-w-0">
+    <!-- Topbar cố định -->
+    <header class="h-16 bg-surface border-b border-outline-variant px-2xl flex items-center justify-between gap-lg shrink-0">
+      <div class="relative w-full max-w-md">
+        <span class="material-symbols-outlined text-[20px] text-on-surface-variant absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none">search</span>
+        <input type="search" placeholder="Tìm kiếm nhanh đề thi, mã học phần..." aria-label="Tìm kiếm nhanh" class="w-full pl-10 pr-4 py-sm rounded-md border border-outline-variant bg-background text-on-surface font-body text-body-md placeholder:text-on-surface-variant focus:border-interactive focus:ring-1 focus:ring-interactive">
+      </div>
+
+      <div class="flex items-center gap-md shrink-0">
+        <div class="text-right">
+          <p data-design-text-token="title-sm" class="font-title text-title-sm text-on-surface">TS. Nguyễn Minh Tuấn</p>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Giảng viên bộ môn</p>
+        </div>
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBe4yg-fG_BweKcMOYIipQ-y_1krHgwcDTS-OM9oRZzb4fxn0dcAOO3bifHdmsKndn8RBi7NKD9E8trnktwR0yBTkEPPJqst4w-ZMIyr6KhgZ-S0izu8lJIkS4OwLV1gljOfUuD6sASj4K3NH6pu_cfdslqPQPhDttnKi106q8It_pqnbEnVy-HuvHHjDYdKufKw51l9RY7HTv57m79nyY5kZKbR8PlngwOj0K5HXJIiFhokQYrzpesaA" alt="Ảnh đại diện TS. Nguyễn Minh Tuấn" class="w-10 h-10 rounded-full object-cover border border-outline-variant" data-stitch-original-src="ac2f881c58d2ccad===../../images/lecturer_avatar.jpg">
+      </div>
+    </header>
+
+    <!-- Nội dung trang -->
+    <main class="p-2xl flex flex-col gap-xl max-w-[1200px] w-full">
+      <!-- Tiêu đề trang & nút chính -->
+      <div class="flex flex-wrap items-center justify-between gap-lg">
+        <div>
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">Quản lý Đề thi TOEIC Reading</h1>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant mt-xs">Quản lý ngân hàng đề chuẩn 100 câu – 75 phút, cấu hình hoán vị và xuất bản ca thi cho sinh viên.</p>
+        </div>
+        <div class="flex items-center gap-md">
+          <div class="relative w-64">
+            <span class="material-symbols-outlined text-[18px] text-on-surface-variant absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none">filter_list</span>
+            <input type="text" placeholder="Lọc theo tên đề thi..." aria-label="Lọc danh sách đề thi" class="w-full pl-9 pr-3 py-sm min-h-[44px] rounded-md border border-outline-variant bg-surface text-on-surface font-body text-body-md focus:border-interactive focus:ring-1 focus:ring-interactive">
+          </div>
+          <!-- COMPONENT: button-with-icon -->
+          <a href="../web-word-import/NhapDeTuWord.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-sm px-lg py-md min-h-[44px] rounded-md bg-interactive text-on-interactive hover:bg-primary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">add</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Nhập file Word (.docx)</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Hàng 4 thẻ KPI -->
+      <section class="grid grid-cols-4 gap-lg items-stretch" aria-label="Chỉ số tổng quan">
+        <!-- COMPONENT: card-elevated -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface border border-outline-variant rounded-md p-xl shadow-sm flex flex-col justify-between gap-sm h-full">
+          <header class="flex items-center justify-between gap-sm">
+            <h2 data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface-variant">Tổng số đề thi</h2>
+            <span class="w-9 h-9 rounded-md bg-primary-container text-on-primary-container flex items-center justify-center">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">description</span>
+            </span>
+          </header>
+          <div>
+            <p data-design-text-token="display-lg" class="font-display text-display-lg text-on-surface tabular-nums">12</p>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant mt-xs">Bộ đề 100 câu chuẩn</p>
+          </div>
+        </article>
+
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface border border-outline-variant rounded-md p-xl shadow-sm flex flex-col justify-between gap-sm h-full">
+          <header class="flex items-center justify-between gap-sm">
+            <h2 data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface-variant">Đề đang mở thi</h2>
+            <span class="w-9 h-9 rounded-md bg-success-container text-on-success-container flex items-center justify-center">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">check_circle</span>
+            </span>
+          </header>
+          <div>
+            <p data-design-text-token="display-lg" class="font-display text-display-lg text-on-surface tabular-nums">4</p>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-success-container mt-xs">Sẵn sàng trên ứng dụng</p>
+          </div>
+        </article>
+
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface border border-outline-variant rounded-md p-xl shadow-sm flex flex-col justify-between gap-sm h-full">
+          <header class="flex items-center justify-between gap-sm">
+            <h2 data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface-variant">Tổng lượt làm bài</h2>
+            <span class="w-9 h-9 rounded-md bg-interactive-container text-on-interactive-container flex items-center justify-center">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">groups</span>
+            </span>
+          </header>
+          <div>
+            <p data-design-text-token="display-lg" class="font-display text-display-lg text-on-surface tabular-nums">348</p>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant mt-xs">Sinh viên đã nộp bài</p>
+          </div>
+        </article>
+
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface border border-outline-variant rounded-md p-xl shadow-sm flex flex-col justify-between gap-sm h-full">
+          <header class="flex items-center justify-between gap-sm">
+            <h2 data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface-variant">Điểm trung bình</h2>
+            <span class="w-9 h-9 rounded-md bg-warning-container text-on-warning-container flex items-center justify-center">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">analytics</span>
+            </span>
+          </header>
+          <div>
+            <p data-design-text-token="display-lg" class="font-display text-display-lg text-on-surface tabular-nums">71.5 <span class="text-title-lg text-on-surface-variant font-normal">/ 100</span></p>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant mt-xs">Tỷ lệ đạt chuẩn: 78.4%</p>
+          </div>
+        </article>
+      </section>
+
+      <!-- Bảng dữ liệu danh sách đề thi -->
+      <section aria-label="Danh sách đề thi">
+        <!-- COMPONENT: table-standard -->
+        <div data-component-id="table-standard" data-component-type="table" data-component-variant="standard" class="w-full bg-surface border border-outline-variant rounded-md overflow-hidden shadow-sm">
+          <table class="w-full text-left border-collapse">
+            <thead class="bg-surface-variant border-b border-outline-variant">
+              <tr>
+                <th scope="col" class="px-lg py-md text-on-surface-variant">
+                  <span data-design-text-token="label-md" class="font-label text-label-md">Tên đề thi</span>
+                </th>
+                <th scope="col" class="px-lg py-md text-on-surface-variant">
+                  <span data-design-text-token="label-md" class="font-label text-label-md">Cấu trúc</span>
+                </th>
+                <th scope="col" class="px-lg py-md text-on-surface-variant">
+                  <span data-design-text-token="label-md" class="font-label text-label-md">Thời gian</span>
+                </th>
+                <th scope="col" class="px-lg py-md text-on-surface-variant">
+                  <span data-design-text-token="label-md" class="font-label text-label-md">Hoán vị</span>
+                </th>
+                <th scope="col" class="px-lg py-md text-on-surface-variant">
+                  <span data-design-text-token="label-md" class="font-label text-label-md">Trạng thái</span>
+                </th>
+                <th scope="col" class="px-lg py-md text-on-surface-variant">
+                  <span data-design-text-token="label-md" class="font-label text-label-md">Xuất bản ca thi</span>
+                </th>
+                <th scope="col" class="px-lg py-md text-on-surface-variant text-right">
+                  <span data-design-text-token="label-md" class="font-label text-label-md">Thao tác</span>
+                </th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-outline-variant">
+              <!-- Dòng 1 -->
+              <tr class="hover:bg-background transition-colors duration-state-change">
+                <td class="px-lg py-lg">
+                  <p data-design-text-token="title-sm" class="font-title text-title-sm text-on-surface">Đề thi TOEIC Reading số 01</p>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Cập nhật: 20/12/2026</p>
+                </td>
+                <td class="px-lg py-lg text-on-surface">
+                  <span data-design-text-token="body-md" class="font-body text-body-md">100 câu • Part 5, 6, 7</span>
+                </td>
+                <td class="px-lg py-lg text-on-surface tabular-nums">
+                  <span data-design-text-token="body-md" class="font-body text-body-md">75 phút</span>
+                </td>
+                <td class="px-lg py-lg">
+                  <div class="flex flex-wrap gap-xs">
+                    <span class="inline-flex items-center gap-xs px-sm py-xs rounded-md bg-primary-container text-on-primary-container font-label text-label-sm">
+                      <span class="material-symbols-outlined text-[14px]" aria-hidden="true">shuffle</span>
+                      Hoán vị câu hỏi
+                    </span>
+                    <span class="inline-flex items-center gap-xs px-sm py-xs rounded-md bg-primary-container text-on-primary-container font-label text-label-sm">
+                      <span class="material-symbols-outlined text-[14px]" aria-hidden="true">swap_vert</span>
+                      Hoán vị đáp án
+                    </span>
+                  </div>
+                </td>
+                <td class="px-lg py-lg">
+                  <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-xs px-md py-xs rounded-full bg-success-container text-on-success-container">
+                    <span class="w-1.5 h-1.5 rounded-full bg-success"></span>
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm">Đang mở thi</span>
+                  </span>
+                </td>
+                <td class="px-lg py-lg">
+                  <button type="button" role="switch" aria-checked="true" aria-label="Bật xuất bản ca thi Đề số 01" class="relative inline-flex h-6 w-11 shrink-0 cursor-pointer rounded-full bg-success transition-colors duration-state-change focus:outline-none focus:ring-2 focus:ring-interactive">
+                    <span class="translate-x-5 pointer-events-none inline-block h-5 w-5 transform rounded-full bg-surface shadow-sm mt-0.5 ml-0.5 transition duration-state-change"></span>
+                  </button>
+                </td>
+                <td class="px-lg py-lg text-right">
+                  <div class="inline-flex items-center gap-sm">
+                    <a href="../web-exam-preview/XemTruocChinhSuaDeThi.html" class="inline-flex items-center gap-xs px-md py-sm rounded-md border border-outline-variant bg-surface text-on-surface hover:bg-surface-variant font-label text-label-md">
+                      <span class="material-symbols-outlined text-[16px]" aria-hidden="true">visibility</span>
+                      <span>Xem trước &amp; Sửa</span>
+                    </a>
+                    <a href="../web-analytics/ThongKePhanTich.html" class="inline-flex items-center gap-xs px-md py-sm rounded-md border border-outline-variant bg-surface text-interactive hover:bg-interactive-container font-label text-label-md">
+                      <span class="material-symbols-outlined text-[16px]" aria-hidden="true">analytics</span>
+                      <span>Thống kê</span>
+                    </a>
+                  </div>
+                </td>
+              </tr>
+
+              <!-- Dòng 2 -->
+              <tr class="hover:bg-background transition-colors duration-state-change">
+                <td class="px-lg py-lg">
+                  <p data-design-text-token="title-sm" class="font-title text-title-sm text-on-surface">Đề thi TOEIC Reading số 02</p>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Cập nhật: 18/12/2026</p>
+                </td>
+                <td class="px-lg py-lg text-on-surface">
+                  <span data-design-text-token="body-md" class="font-body text-body-md">100 câu • Part 5, 6, 7</span>
+                </td>
+                <td class="px-lg py-lg text-on-surface tabular-nums">
+                  <span data-design-text-token="body-md" class="font-body text-body-md">75 phút</span>
+                </td>
+                <td class="px-lg py-lg">
+                  <div class="flex flex-wrap gap-xs">
+                    <span class="inline-flex items-center gap-xs px-sm py-xs rounded-md bg-primary-container text-on-primary-container font-label text-label-sm">
+                      <span class="material-symbols-outlined text-[14px]" aria-hidden="true">shuffle</span>
+                      Hoán vị câu hỏi
+                    </span>
+                    <span class="inline-flex items-center gap-xs px-sm py-xs rounded-md bg-primary-container text-on-primary-container font-label text-label-sm">
+                      <span class="material-symbols-outlined text-[14px]" aria-hidden="true">swap_vert</span>
+                      Hoán vị đáp án
+                    </span>
+                  </div>
+                </td>
+                <td class="px-lg py-lg">
+                  <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-xs px-md py-xs rounded-full bg-success-container text-on-success-container">
+                    <span class="w-1.5 h-1.5 rounded-full bg-success"></span>
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm">Đang mở thi</span>
+                  </span>
+                </td>
+                <td class="px-lg py-lg">
+                  <button type="button" role="switch" aria-checked="true" aria-label="Bật xuất bản ca thi Đề số 02" class="relative inline-flex h-6 w-11 shrink-0 cursor-pointer rounded-full bg-success transition-colors duration-state-change focus:outline-none focus:ring-2 focus:ring-interactive">
+                    <span class="translate-x-5 pointer-events-none inline-block h-5 w-5 transform rounded-full bg-surface shadow-sm mt-0.5 ml-0.5 transition duration-state-change"></span>
+                  </button>
+                </td>
+                <td class="px-lg py-lg text-right">
+                  <div class="inline-flex items-center gap-sm">
+                    <a href="../web-exam-preview/XemTruocChinhSuaDeThi.html" class="inline-flex items-center gap-xs px-md py-sm rounded-md border border-outline-variant bg-surface text-on-surface hover:bg-surface-variant font-label text-label-md">
+                      <span class="material-symbols-outlined text-[16px]" aria-hidden="true">visibility</span>
+                      <span>Xem trước &amp; Sửa</span>
+                    </a>
+                    <a href="../web-analytics/ThongKePhanTich.html" class="inline-flex items-center gap-xs px-md py-sm rounded-md border border-outline-variant bg-surface text-interactive hover:bg-interactive-container font-label text-label-md">
+                      <span class="material-symbols-outlined text-[16px]" aria-hidden="true">analytics</span>
+                      <span>Thống kê</span>
+                    </a>
+                  </div>
+                </td>
+              </tr>
+
+              <!-- Dòng 3 -->
+              <tr class="hover:bg-background transition-colors duration-state-change">
+                <td class="px-lg py-lg">
+                  <p data-design-text-token="title-sm" class="font-title text-title-sm text-on-surface">Đề thi TOEIC Reading số 03</p>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Cập nhật: 15/12/2026</p>
+                </td>
+                <td class="px-lg py-lg text-on-surface">
+                  <span data-design-text-token="body-md" class="font-body text-body-md">100 câu • Part 5, 6, 7</span>
+                </td>
+                <td class="px-lg py-lg text-on-surface tabular-nums">
+                  <span data-design-text-token="body-md" class="font-body text-body-md">75 phút</span>
+                </td>
+                <td class="px-lg py-lg">
+                  <div class="flex flex-wrap gap-xs">
+                    <span class="inline-flex items-center gap-xs px-sm py-xs rounded-md bg-primary-container text-on-primary-container font-label text-label-sm">
+                      <span class="material-symbols-outlined text-[14px]" aria-hidden="true">swap_vert</span>
+                      Hoán vị đáp án
+                    </span>
+                  </div>
+                </td>
+                <td class="px-lg py-lg">
+                  <span data-component-id="badge-neutral" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-xs px-md py-xs rounded-full bg-neutral-container text-on-neutral-container">
+                    <span class="w-1.5 h-1.5 rounded-full bg-neutral"></span>
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm">Bản nháp</span>
+                  </span>
+                </td>
+                <td class="px-lg py-lg">
+                  <button type="button" role="switch" aria-checked="false" aria-label="Tắt xuất bản ca thi Đề số 03" class="relative inline-flex h-6 w-11 shrink-0 cursor-pointer rounded-full bg-neutral-container border border-outline transition-colors duration-state-change focus:outline-none focus:ring-2 focus:ring-interactive">
+                    <span class="translate-x-0 pointer-events-none inline-block h-5 w-5 transform rounded-full bg-surface shadow-sm mt-0.5 ml-0.5 transition duration-state-change"></span>
+                  </button>
+                </td>
+                <td class="px-lg py-lg text-right">
+                  <div class="inline-flex items-center gap-sm">
+                    <a href="../web-exam-preview/XemTruocChinhSuaDeThi.html" class="inline-flex items-center gap-xs px-md py-sm rounded-md border border-outline-variant bg-surface text-on-surface hover:bg-surface-variant font-label text-label-md">
+                      <span class="material-symbols-outlined text-[16px]" aria-hidden="true">visibility</span>
+                      <span>Xem trước &amp; Sửa</span>
+                    </a>
+                    <a href="../web-analytics/ThongKePhanTich.html" class="inline-flex items-center gap-xs px-md py-sm rounded-md border border-outline-variant bg-surface text-interactive hover:bg-interactive-container font-label text-label-md">
+                      <span class="material-symbols-outlined text-[16px]" aria-hidden="true">analytics</span>
+                      <span>Thống kê</span>
+                    </a>
+                  </div>
+                </td>
+              </tr>
+
+              <!-- Dòng 4 -->
+              <tr class="hover:bg-background transition-colors duration-state-change">
+                <td class="px-lg py-lg">
+                  <p data-design-text-token="title-sm" class="font-title text-title-sm text-on-surface">Đề thi TOEIC Reading số 04</p>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Cập nhật: 11/12/2026</p>
+                </td>
+                <td class="px-lg py-lg text-on-surface">
+                  <span data-design-text-token="body-md" class="font-body text-body-md">100 câu • Part 5, 6, 7</span>
+                </td>
+                <td class="px-lg py-lg text-on-surface tabular-nums">
+                  <span data-design-text-token="body-md" class="font-body text-body-md">75 phút</span>
+                </td>
+                <td class="px-lg py-lg">
+                  <div class="flex flex-wrap gap-xs">
+                    <span class="inline-flex items-center gap-xs px-sm py-xs rounded-md bg-primary-container text-on-primary-container font-label text-label-sm">
+                      <span class="material-symbols-outlined text-[14px]" aria-hidden="true">shuffle</span>
+                      Hoán vị câu hỏi
+                    </span>
+                    <span class="inline-flex items-center gap-xs px-sm py-xs rounded-md bg-primary-container text-on-primary-container font-label text-label-sm">
+                      <span class="material-symbols-outlined text-[14px]" aria-hidden="true">swap_vert</span>
+                      Hoán vị đáp án
+                    </span>
+                  </div>
+                </td>
+                <td class="px-lg py-lg">
+                  <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-xs px-md py-xs rounded-full bg-success-container text-on-success-container">
+                    <span class="w-1.5 h-1.5 rounded-full bg-success"></span>
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm">Đang mở thi</span>
+                  </span>
+                </td>
+                <td class="px-lg py-lg">
+                  <button type="button" role="switch" aria-checked="true" aria-label="Bật xuất bản ca thi Đề số 04" class="relative inline-flex h-6 w-11 shrink-0 cursor-pointer rounded-full bg-success transition-colors duration-state-change focus:outline-none focus:ring-2 focus:ring-interactive">
+                    <span class="translate-x-5 pointer-events-none inline-block h-5 w-5 transform rounded-full bg-surface shadow-sm mt-0.5 ml-0.5 transition duration-state-change"></span>
+                  </button>
+                </td>
+                <td class="px-lg py-lg text-right">
+                  <div class="inline-flex items-center gap-sm">
+                    <a href="../web-exam-preview/XemTruocChinhSuaDeThi.html" class="inline-flex items-center gap-xs px-md py-sm rounded-md border border-outline-variant bg-surface text-on-surface hover:bg-surface-variant font-label text-label-md">
+                      <span class="material-symbols-outlined text-[16px]" aria-hidden="true">visibility</span>
+                      <span>Xem trước &amp; Sửa</span>
+                    </a>
+                    <a href="../web-analytics/ThongKePhanTich.html" class="inline-flex items-center gap-xs px-md py-sm rounded-md border border-outline-variant bg-surface text-interactive hover:bg-interactive-container font-label text-label-md">
+                      <span class="material-symbols-outlined text-[16px]" aria-hidden="true">analytics</span>
+                      <span>Thống kê</span>
+                    </a>
+                  </div>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </div>
+
+
+
+</body></html>

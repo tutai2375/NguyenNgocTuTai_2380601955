@@ -1,0 +1,400 @@
+<!DOCTYPE html><html lang="vi"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thống kê &amp; Phân tích Kết quả — TOEIC Studio</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="68d5e344d5e7de25===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#1E3A8A',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#EFF6FF',
+        'on-primary-container': '#1E3A8A',
+        'interactive': '#2563EB',
+        'on-interactive': '#FFFFFF',
+        'interactive-container': '#EFF6FF',
+        'on-interactive-container': '#1D4ED8',
+        'success': '#10B981',
+        'on-success': '#022C22',
+        'success-solid': '#059669',
+        'on-success-solid': '#1C1C1C',
+        'success-container': '#ECFDF5',
+        'on-success-container': '#047857',
+        'warning': '#F59E0B',
+        'on-warning': '#451A03',
+        'warning-container': '#FFFBEB',
+        'on-warning-container': '#B45309',
+        'error': '#EF4444',
+        'on-error': '#3C0909',
+        'error-solid': '#DC2626',
+        'on-error-solid': '#FFFFFF',
+        'error-container': '#FEF2F2',
+        'on-error-container': '#B91C1C',
+        'neutral': '#64748B',
+        'on-neutral': '#FFFFFF',
+        'neutral-container': '#F1F5F9',
+        'on-neutral-container': '#334155',
+        'background': '#F8FAFC',
+        'on-background': '#0F172A',
+        'surface': '#FFFFFF',
+        'on-surface': '#0F172A',
+        'surface-variant': '#F1F5F9',
+        'on-surface-variant': '#475569',
+        'outline': '#94A3B8',
+        'outline-variant': '#E2E8F0',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        '2xl': '32px',
+        '3xl': '48px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'timer': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'timer-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-background text-on-background font-body min-h-screen flex">
+
+  <!-- Sidebar cố định bên trái (đồng bộ với Web 1 & 2) -->
+  <aside class="w-64 shrink-0 bg-surface border-r border-outline-variant min-h-screen flex flex-col justify-between">
+    <div>
+      <div class="h-16 px-xl border-b border-outline-variant flex items-center gap-md">
+        <div class="w-9 h-9 rounded-md bg-primary text-on-primary flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-[20px]">school</span>
+        </div>
+        <div>
+          <span data-design-text-token="title-md" class="font-title text-title-md text-primary block leading-tight">TOEIC Studio</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant block">Cổng Giảng viên</span>
+        </div>
+      </div>
+
+      <nav class="p-lg flex flex-col gap-xs" aria-label="Điều hướng chính">
+        <a href="../web-exam-list/QuanLyDeThi.html" class="flex items-center gap-md px-md py-md rounded-md text-on-surface-variant hover:bg-surface-variant hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]">folder_open</span>
+          <span data-design-text-token="label-lg">Quản lý đề thi</span>
+        </a>
+        <a href="../web-word-import/NhapDeTuWord.html" class="flex items-center gap-md px-md py-md rounded-md text-on-surface-variant hover:bg-surface-variant hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]">upload_file</span>
+          <span data-design-text-token="label-lg">Nhập đề từ Word</span>
+        </a>
+        <a href="ThongKePhanTich.html" class="flex items-center gap-md px-md py-md rounded-md bg-primary-container text-on-primary-container font-label text-label-lg font-semibold">
+          <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;">bar_chart</span>
+          <span data-design-text-token="label-lg">Thống kê &amp; Phân tích</span>
+        </a>
+      </nav>
+    </div>
+
+    <div class="p-lg border-t border-outline-variant">
+      <div class="bg-background rounded-md p-md border border-outline-variant">
+        <p data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Học kỳ 1 • 2026–2027</p>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface mt-xs">Khoa Ngoại ngữ • ĐH Quốc gia</p>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Khung nội dung chính -->
+  <div class="flex-1 flex flex-col min-w-0">
+    <!-- Topbar cố định -->
+    <header class="h-16 bg-surface border-b border-outline-variant px-2xl flex items-center justify-between gap-lg shrink-0">
+      <div class="relative w-full max-w-md">
+        <span class="material-symbols-outlined text-[20px] text-on-surface-variant absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none">search</span>
+        <input type="search" placeholder="Tìm kiếm nhanh đề thi, mã học phần..." aria-label="Tìm kiếm nhanh" class="w-full pl-10 pr-4 py-sm rounded-md border border-outline-variant bg-background text-on-surface font-body text-body-md placeholder:text-on-surface-variant focus:border-interactive focus:ring-1 focus:ring-interactive">
+      </div>
+
+      <div class="flex items-center gap-md shrink-0">
+        <div class="text-right">
+          <p data-design-text-token="title-sm" class="font-title text-title-sm text-on-surface">TS. Nguyễn Minh Tuấn</p>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Giảng viên bộ môn</p>
+        </div>
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBe4yg-fG_BweKcMOYIipQ-y_1krHgwcDTS-OM9oRZzb4fxn0dcAOO3bifHdmsKndn8RBi7NKD9E8trnktwR0yBTkEPPJqst4w-ZMIyr6KhgZ-S0izu8lJIkS4OwLV1gljOfUuD6sASj4K3NH6pu_cfdslqPQPhDttnKi106q8It_pqnbEnVy-HuvHHjDYdKufKw51l9RY7HTv57m79nyY5kZKbR8PlngwOj0K5HXJIiFhokQYrzpesaA" alt="Ảnh đại diện TS. Nguyễn Minh Tuấn" class="w-10 h-10 rounded-full object-cover border border-outline-variant" data-stitch-original-src="ac2f881c58d2ccad===../../images/lecturer_avatar.jpg">
+      </div>
+    </header>
+
+    <!-- Nội dung chính -->
+    <main class="p-2xl flex flex-col gap-xl max-w-[1200px] w-full">
+      <!-- Thanh tiêu đề & bộ lọc -->
+      <div class="flex flex-wrap items-center justify-between gap-lg">
+        <div>
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">Thống kê &amp; Phân tích kết quả</h1>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant mt-xs">Đánh giá mức độ phân hóa câu hỏi và tỷ lệ hoàn thành bài thi của sinh viên.</p>
+        </div>
+        <div class="flex items-center gap-md">
+          <select aria-label="Chọn đề thi để xem thống kê" class="min-h-[44px] px-lg py-sm rounded-md border border-outline-variant bg-surface text-on-surface font-label text-label-lg focus:border-interactive focus:ring-1 focus:ring-interactive">
+            <option selected>Đề thi TOEIC Reading số 01</option>
+            <option>Đề thi TOEIC Reading số 02</option>
+            <option>Đề thi TOEIC Reading số 04</option>
+          </select>
+          <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center gap-sm px-lg py-md min-h-[44px] rounded-md bg-surface border border-outline-variant text-on-surface hover:bg-surface-variant font-label text-label-lg">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">download</span>
+            <span data-design-text-token="label-lg">Xuất báo cáo</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Hàng 4 thẻ chỉ số -->
+      <section class="grid grid-cols-4 gap-lg items-stretch" aria-label="Chỉ số kết quả">
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface border border-outline-variant rounded-md p-xl shadow-sm flex flex-col justify-between gap-sm h-full">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface-variant">Tổng lượt làm bài</span>
+          <p data-design-text-token="display-lg" class="font-display text-display-lg text-on-surface tabular-nums">142</p>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Ca thi sáng 20/12/2026</span>
+        </article>
+
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface border border-outline-variant rounded-md p-xl shadow-sm flex flex-col justify-between gap-sm h-full">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface-variant">Điểm trung bình</span>
+          <p data-design-text-token="display-lg" class="font-display text-display-lg text-primary tabular-nums">71.5 <span class="text-title-lg text-on-surface-variant font-normal">/ 100</span></p>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-success-container">Cao nhất: 96 / 100</span>
+        </article>
+
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface border border-outline-variant rounded-md p-xl shadow-sm flex flex-col justify-between gap-sm h-full">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface-variant">Tỷ lệ nộp đúng giờ</span>
+          <p data-design-text-token="display-lg" class="font-display text-display-lg text-on-success-container tabular-nums">94%</p>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">133 / 142 sinh viên</span>
+        </article>
+
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface border border-outline-variant rounded-md p-xl shadow-sm flex flex-col justify-between gap-sm h-full">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface-variant">Số câu bỏ qua TB</span>
+          <p data-design-text-token="display-lg" class="font-display text-display-lg text-on-warning-container tabular-nums">3.2</p>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Tập trung ở Part 7</span>
+        </article>
+      </section>
+
+      <!-- Hàng biểu đồ -->
+      <section class="grid grid-cols-12 gap-xl items-stretch" aria-label="Biểu đồ phân tích">
+        <!-- Biểu đồ cột: Phân bố điểm số sinh viên -->
+        <div class="col-span-6 bg-surface border border-outline-variant rounded-md p-xl shadow-sm flex flex-col justify-between gap-lg">
+          <div>
+            <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Phân bố điểm số sinh viên</h2>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Số lượng sinh viên theo từng khoảng điểm (thang 100)</p>
+          </div>
+          <div class="h-52 flex items-end justify-between gap-md pt-lg border-b border-outline-variant pb-sm tabular-nums">
+            <div class="flex-1 flex flex-col items-center gap-xs h-full justify-end">
+              <span class="font-label text-label-sm text-on-surface-variant">6</span>
+              <div class="w-full bg-primary-container rounded-t-sm h-[14%]"></div>
+              <span class="font-label text-label-sm text-on-surface-variant">0–40</span>
+            </div>
+            <div class="flex-1 flex flex-col items-center gap-xs h-full justify-end">
+              <span class="font-label text-label-sm text-on-surface-variant">19</span>
+              <div class="w-full bg-primary-container rounded-t-sm h-[36%]"></div>
+              <span class="font-label text-label-sm text-on-surface-variant">41–55</span>
+            </div>
+            <div class="flex-1 flex flex-col items-center gap-xs h-full justify-end">
+              <span class="font-label text-label-sm text-on-surface-variant">42</span>
+              <div class="w-full bg-interactive rounded-t-sm h-[78%]"></div>
+              <span class="font-label text-label-sm text-on-surface font-semibold">56–70</span>
+            </div>
+            <div class="flex-1 flex flex-col items-center gap-xs h-full justify-end">
+              <span class="font-label text-label-sm text-on-surface font-semibold">51</span>
+              <div class="w-full bg-primary rounded-t-sm h-[95%]"></div>
+              <span class="font-label text-label-sm text-on-surface font-semibold">71–85</span>
+            </div>
+            <div class="flex-1 flex flex-col items-center gap-xs h-full justify-end">
+              <span class="font-label text-label-sm text-on-surface-variant">24</span>
+              <div class="w-full bg-success rounded-t-sm h-[46%]"></div>
+              <span class="font-label text-label-sm text-on-surface-variant">86–100</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Biểu đồ cột ngang: Tỷ lệ Đúng / Sai / Bỏ qua theo Part 5, 6, 7 -->
+        <div class="col-span-6 bg-surface border border-outline-variant rounded-md p-xl shadow-sm flex flex-col justify-between gap-lg">
+          <div class="flex flex-wrap items-start justify-between gap-sm">
+            <div>
+              <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Tỷ lệ Đúng / Sai / Bỏ qua theo Part 5, 6, 7</h2>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Tổng hợp trên 142 bài thi đã nộp</p>
+            </div>
+            <div class="flex items-center gap-md font-label text-label-sm">
+              <span class="inline-flex items-center gap-xs text-on-surface"><span class="w-2.5 h-2.5 rounded-full bg-success"></span>Đúng</span>
+              <span class="inline-flex items-center gap-xs text-on-surface"><span class="w-2.5 h-2.5 rounded-full bg-error"></span>Sai</span>
+              <span class="inline-flex items-center gap-xs text-on-surface"><span class="w-2.5 h-2.5 rounded-full bg-neutral"></span>Bỏ qua</span>
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-lg tabular-nums">
+            <div class="flex flex-col gap-xs">
+              <div class="flex justify-between font-label text-label-md">
+                <span class="text-on-surface font-semibold">Part 5 (30 câu)</span>
+                <span class="text-on-surface-variant">Đúng 81% • Sai 17% • Bỏ qua 2%</span>
+              </div>
+              <div class="h-4 w-full rounded-full overflow-hidden flex bg-neutral-container">
+                <div class="bg-success h-full w-[81%]"></div>
+                <div class="bg-error h-full w-[17%]"></div>
+                <div class="bg-neutral h-full w-[2%]"></div>
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-xs">
+              <div class="flex justify-between font-label text-label-md">
+                <span class="text-on-surface font-semibold">Part 6 (16 câu)</span>
+                <span class="text-on-surface-variant">Đúng 74% • Sai 22% • Bỏ qua 4%</span>
+              </div>
+              <div class="h-4 w-full rounded-full overflow-hidden flex bg-neutral-container">
+                <div class="bg-success h-full w-[74%]"></div>
+                <div class="bg-error h-full w-[22%]"></div>
+                <div class="bg-neutral h-full w-[4%]"></div>
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-xs">
+              <div class="flex justify-between font-label text-label-md">
+                <span class="text-on-surface font-semibold">Part 7 (54 câu)</span>
+                <span class="text-on-surface-variant">Đúng 65% • Sai 27% • Bỏ qua 8%</span>
+              </div>
+              <div class="h-4 w-full rounded-full overflow-hidden flex bg-neutral-container">
+                <div class="bg-success h-full w-[65%]"></div>
+                <div class="bg-error h-full w-[27%]"></div>
+                <div class="bg-neutral h-full w-[8%]"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Bảng toàn chiều rộng: Top 10 câu hỏi nhiều sinh viên làm sai nhất -->
+      <section class="flex flex-col gap-md" aria-label="Top 10 câu hỏi nhiều sinh viên làm sai nhất">
+        <div class="flex items-center justify-between">
+          <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Top 10 câu hỏi nhiều sinh viên làm sai nhất</h2>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Hiển thị 5 câu có tỷ lệ sai cao nhất</span>
+        </div>
+
+        <div data-component-id="table-interactive" data-component-type="table" data-component-variant="interactive" class="w-full bg-surface border border-outline-variant rounded-md overflow-hidden shadow-sm">
+          <table class="w-full text-left border-collapse">
+            <thead class="bg-surface-variant border-b border-outline-variant">
+              <tr>
+                <th scope="col" class="px-lg py-md text-on-surface-variant"><span data-design-text-token="label-md" class="font-label text-label-md">Hạng</span></th>
+                <th scope="col" class="px-lg py-md text-on-surface-variant"><span data-design-text-token="label-md" class="font-label text-label-md">Câu &amp; Phần</span></th>
+                <th scope="col" class="px-lg py-md text-on-surface-variant"><span data-design-text-token="label-md" class="font-label text-label-md">Trích đoạn câu hỏi</span></th>
+                <th scope="col" class="px-lg py-md text-on-surface-variant"><span data-design-text-token="label-md" class="font-label text-label-md">Số lượt làm sai</span></th>
+                <th scope="col" class="px-lg py-md text-on-surface-variant"><span data-design-text-token="label-md" class="font-label text-label-md">Tỷ lệ sai</span></th>
+                <th scope="col" class="px-lg py-md text-on-surface-variant"><span data-design-text-token="label-md" class="font-label text-label-md">Đáp án hay chọn nhầm nhất</span></th>
+                <th scope="col" class="px-lg py-md text-on-surface-variant text-right"><span data-design-text-token="label-md" class="font-label text-label-md">Thao tác</span></th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-outline-variant tabular-nums">
+              <tr class="hover:bg-background transition-colors duration-state-change">
+                <td class="px-lg py-md font-title text-title-sm text-on-error-container">#1</td>
+                <td class="px-lg py-md font-title text-title-sm text-on-surface">Câu 184 • Part 7</td>
+                <td class="px-lg py-md font-body text-body-md text-on-surface-variant max-w-xs truncate">What is implied about the revised shipping schedule?</td>
+                <td class="px-lg py-md font-body text-body-md text-on-surface">118 / 142</td>
+                <td class="px-lg py-md">
+                  <div class="flex items-center gap-sm">
+                    <div class="w-24 h-2 rounded-full bg-error-container overflow-hidden"><div class="h-full bg-error w-[83%]"></div></div>
+                    <span class="font-label text-label-md text-on-error-container font-semibold">83.1%</span>
+                  </div>
+                </td>
+                <td class="px-lg py-md"><span class="px-sm py-xs rounded-md bg-error-container text-on-error-container font-label text-label-sm">Đáp án (C)</span></td>
+                <td class="px-lg py-md text-right"><a href="../web-exam-preview/XemTruocChinhSuaDeThi.html" class="font-label text-label-md text-interactive hover:underline">Xem chi tiết</a></td>
+              </tr>
+
+              <tr class="hover:bg-background transition-colors duration-state-change">
+                <td class="px-lg py-md font-title text-title-sm text-on-error-container">#2</td>
+                <td class="px-lg py-md font-title text-title-sm text-on-surface">Câu 131 • Part 6</td>
+                <td class="px-lg py-md font-body text-body-md text-on-surface-variant max-w-xs truncate">...test out our world-class facilities at [131] of our four...</td>
+                <td class="px-lg py-md font-body text-body-md text-on-surface">104 / 142</td>
+                <td class="px-lg py-md">
+                  <div class="flex items-center gap-sm">
+                    <div class="w-24 h-2 rounded-full bg-error-container overflow-hidden"><div class="h-full bg-error w-[73%]"></div></div>
+                    <span class="font-label text-label-md text-on-error-container font-semibold">73.2%</span>
+                  </div>
+                </td>
+                <td class="px-lg py-md"><span class="px-sm py-xs rounded-md bg-error-container text-on-error-container font-label text-label-sm">Đáp án (B)</span></td>
+                <td class="px-lg py-md text-right"><a href="../web-exam-preview/XemTruocChinhSuaDeThi.html" class="font-label text-label-md text-interactive hover:underline">Xem chi tiết</a></td>
+              </tr>
+
+              <tr class="hover:bg-background transition-colors duration-state-change">
+                <td class="px-lg py-md font-title text-title-sm text-on-warning-container">#3</td>
+                <td class="px-lg py-md font-title text-title-sm text-on-surface">Câu 196 • Part 7</td>
+                <td class="px-lg py-md font-body text-body-md text-on-surface-variant max-w-xs truncate">According to the e-mail, why did Ms. Patel contact Mr. Sato?</td>
+                <td class="px-lg py-md font-body text-body-md text-on-surface">95 / 142</td>
+                <td class="px-lg py-md">
+                  <div class="flex items-center gap-sm">
+                    <div class="w-24 h-2 rounded-full bg-error-container overflow-hidden"><div class="h-full bg-error w-[67%]"></div></div>
+                    <span class="font-label text-label-md text-on-error-container font-semibold">66.9%</span>
+                  </div>
+                </td>
+                <td class="px-lg py-md"><span class="px-sm py-xs rounded-md bg-error-container text-on-error-container font-label text-label-sm">Đáp án (D)</span></td>
+                <td class="px-lg py-md text-right"><a href="../web-exam-preview/XemTruocChinhSuaDeThi.html" class="font-label text-label-md text-interactive hover:underline">Xem chi tiết</a></td>
+              </tr>
+
+              <tr class="hover:bg-background transition-colors duration-state-change">
+                <td class="px-lg py-md font-title text-title-sm text-on-warning-container">#4</td>
+                <td class="px-lg py-md font-title text-title-sm text-on-surface">Câu 124 • Part 5</td>
+                <td class="px-lg py-md font-body text-body-md text-on-surface-variant max-w-xs truncate">The regional manager requested that the audit _____ completed...</td>
+                <td class="px-lg py-md font-body text-body-md text-on-surface">88 / 142</td>
+                <td class="px-lg py-md">
+                  <div class="flex items-center gap-sm">
+                    <div class="w-24 h-2 rounded-full bg-error-container overflow-hidden"><div class="h-full bg-error w-[62%]"></div></div>
+                    <span class="font-label text-label-md text-on-error-container font-semibold">62.0%</span>
+                  </div>
+                </td>
+                <td class="px-lg py-md"><span class="px-sm py-xs rounded-md bg-error-container text-on-error-container font-label text-label-sm">Đáp án (A)</span></td>
+                <td class="px-lg py-md text-right"><a href="../web-exam-preview/XemTruocChinhSuaDeThi.html" class="font-label text-label-md text-interactive hover:underline">Xem chi tiết</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </div>
+
+
+
+</body></html>

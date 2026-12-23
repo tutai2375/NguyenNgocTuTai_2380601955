@@ -1,0 +1,6 @@
+{
+  "name": "TOEIC Studio",
+  "description": "Nền tảng quản lý, nhập đề Word (.docx), chấm điểm và luyện thi TOEIC Reading chuẩn 100 câu dành cho giảng viên và sinh viên.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

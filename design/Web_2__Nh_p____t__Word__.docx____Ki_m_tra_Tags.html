@@ -1,0 +1,343 @@
+<!DOCTYPE html><html lang="vi"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nhập đề từ Word (.docx) — TOEIC Studio</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="68d5e344d5e7de25===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#1E3A8A',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#EFF6FF',
+        'on-primary-container': '#1E3A8A',
+        'interactive': '#2563EB',
+        'on-interactive': '#FFFFFF',
+        'interactive-container': '#EFF6FF',
+        'on-interactive-container': '#1D4ED8',
+        'success': '#10B981',
+        'on-success': '#022C22',
+        'success-solid': '#059669',
+        'on-success-solid': '#1C1C1C',
+        'success-container': '#ECFDF5',
+        'on-success-container': '#047857',
+        'warning': '#F59E0B',
+        'on-warning': '#451A03',
+        'warning-container': '#FFFBEB',
+        'on-warning-container': '#B45309',
+        'error': '#EF4444',
+        'on-error': '#3C0909',
+        'error-solid': '#DC2626',
+        'on-error-solid': '#FFFFFF',
+        'error-container': '#FEF2F2',
+        'on-error-container': '#B91C1C',
+        'neutral': '#64748B',
+        'on-neutral': '#FFFFFF',
+        'neutral-container': '#F1F5F9',
+        'on-neutral-container': '#334155',
+        'background': '#F8FAFC',
+        'on-background': '#0F172A',
+        'surface': '#FFFFFF',
+        'on-surface': '#0F172A',
+        'surface-variant': '#F1F5F9',
+        'on-surface-variant': '#475569',
+        'outline': '#94A3B8',
+        'outline-variant': '#E2E8F0',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        '2xl': '32px',
+        '3xl': '48px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'timer': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'timer-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-background text-on-background font-body min-h-screen flex">
+
+  <!-- Sidebar cố định bên trái (đồng bộ với Web 1) -->
+  <aside class="w-64 shrink-0 bg-surface border-r border-outline-variant min-h-screen flex flex-col justify-between">
+    <div>
+      <div class="h-16 px-xl border-b border-outline-variant flex items-center gap-md">
+        <div class="w-9 h-9 rounded-md bg-primary text-on-primary flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-[20px]">school</span>
+        </div>
+        <div>
+          <span data-design-text-token="title-md" class="font-title text-title-md text-primary block leading-tight">TOEIC Studio</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant block">Cổng Giảng viên</span>
+        </div>
+      </div>
+
+      <nav class="p-lg flex flex-col gap-xs" aria-label="Điều hướng chính">
+        <a href="../web-exam-list/QuanLyDeThi.html" class="flex items-center gap-md px-md py-md rounded-md text-on-surface-variant hover:bg-surface-variant hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]">folder_open</span>
+          <span data-design-text-token="label-lg">Quản lý đề thi</span>
+        </a>
+        <a href="NhapDeTuWord.html" class="flex items-center gap-md px-md py-md rounded-md bg-primary-container text-on-primary-container font-label text-label-lg font-semibold">
+          <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;">upload_file</span>
+          <span data-design-text-token="label-lg">Nhập đề từ Word</span>
+        </a>
+        <a href="../web-analytics/ThongKePhanTich.html" class="flex items-center gap-md px-md py-md rounded-md text-on-surface-variant hover:bg-surface-variant hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]">bar_chart</span>
+          <span data-design-text-token="label-lg">Thống kê &amp; Phân tích</span>
+        </a>
+      </nav>
+    </div>
+
+    <div class="p-lg border-t border-outline-variant">
+      <div class="bg-background rounded-md p-md border border-outline-variant">
+        <p data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Học kỳ 1 • 2026–2027</p>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface mt-xs">Khoa Ngoại ngữ • ĐH Quốc gia</p>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Khung nội dung chính -->
+  <div class="flex-1 flex flex-col min-w-0">
+    <!-- Topbar cố định -->
+    <header class="h-16 bg-surface border-b border-outline-variant px-2xl flex items-center justify-between gap-lg shrink-0">
+      <div class="relative w-full max-w-md">
+        <span class="material-symbols-outlined text-[20px] text-on-surface-variant absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none">search</span>
+        <input type="search" placeholder="Tìm kiếm nhanh đề thi, mã học phần..." aria-label="Tìm kiếm nhanh" class="w-full pl-10 pr-4 py-sm rounded-md border border-outline-variant bg-background text-on-surface font-body text-body-md placeholder:text-on-surface-variant focus:border-interactive focus:ring-1 focus:ring-interactive">
+      </div>
+
+      <div class="flex items-center gap-md shrink-0">
+        <div class="text-right">
+          <p data-design-text-token="title-sm" class="font-title text-title-sm text-on-surface">TS. Nguyễn Minh Tuấn</p>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Giảng viên bộ môn</p>
+        </div>
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBe4yg-fG_BweKcMOYIipQ-y_1krHgwcDTS-OM9oRZzb4fxn0dcAOO3bifHdmsKndn8RBi7NKD9E8trnktwR0yBTkEPPJqst4w-ZMIyr6KhgZ-S0izu8lJIkS4OwLV1gljOfUuD6sASj4K3NH6pu_cfdslqPQPhDttnKi106q8It_pqnbEnVy-HuvHHjDYdKufKw51l9RY7HTv57m79nyY5kZKbR8PlngwOj0K5HXJIiFhokQYrzpesaA" alt="Ảnh đại diện TS. Nguyễn Minh Tuấn" class="w-10 h-10 rounded-full object-cover border border-outline-variant" data-stitch-original-src="ac2f881c58d2ccad===../../images/lecturer_avatar.jpg">
+      </div>
+    </header>
+
+    <!-- Nội dung chính chia 2 cột -->
+    <main class="p-2xl flex flex-col gap-xl max-w-[1200px] w-full">
+      <div>
+        <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">Nhập đề thi từ file Word (.docx) &amp; Kiểm tra lỗi định dạng Tags</h1>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant mt-xs">Hệ thống tự động phân tích cấu trúc 100 câu TOEIC Reading và kiểm tra tính hợp lệ của toàn bộ thẻ định dạng trước khi lưu.</p>
+      </div>
+
+      <div class="grid grid-cols-12 gap-xl items-start">
+        <!-- Cột trái: Tải file & Cấu hình -->
+        <section class="col-span-5 flex flex-col gap-lg" aria-label="Tải file và cấu hình">
+          <!-- Khung kéo thả file .docx -->
+          <div class="bg-surface border border-outline-variant rounded-md p-xl shadow-sm flex flex-col gap-lg">
+            <div class="border-2 border-dashed border-interactive bg-interactive-container rounded-md p-xl text-center flex flex-col items-center gap-md">
+              <div class="w-12 h-12 rounded-full bg-surface text-interactive flex items-center justify-center shadow-sm">
+                <span class="material-symbols-outlined text-[24px]">description</span>
+              </div>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface font-medium">
+                Kéo thả file Word (.docx) đề TOEIC Reading vào đây hoặc chọn từ máy tính
+              </p>
+              <button type="button" class="px-lg py-sm rounded-md bg-surface border border-outline-variant text-interactive font-label text-label-md hover:bg-surface-variant">
+                Chọn tệp .docx
+              </button>
+            </div>
+
+            <!-- File đang chọn -->
+            <div class="flex items-center justify-between gap-md p-md rounded-md bg-background border border-outline-variant">
+              <div class="flex items-center gap-sm min-w-0">
+                <span class="material-symbols-outlined text-[20px] text-interactive shrink-0">article</span>
+                <div class="min-w-0">
+                  <p data-design-text-token="title-sm" class="font-title text-title-sm text-on-surface truncate">De_TOEIC_Reading_So_06.docx</p>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">2.4 MB • Vừa tải lên</p>
+                </div>
+              </div>
+              <span class="inline-flex items-center px-sm py-xs rounded-full bg-error-container text-on-error-container font-label text-label-sm shrink-0">4 lỗi</span>
+            </div>
+
+            <!-- Tùy chọn hoán vị -->
+            <div class="flex flex-col gap-md pt-sm border-t border-outline-variant">
+              <h2 data-design-text-token="title-sm" class="font-title text-title-sm text-on-surface">Tùy chọn phân tích đề thi</h2>
+              <label class="flex items-center justify-between gap-md cursor-pointer">
+                <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">Xử lý hoán vị câu hỏi</span>
+                <input type="checkbox" checked class="h-5 w-5 rounded-sm border-outline text-interactive focus:ring-interactive">
+              </label>
+              <label class="flex items-center justify-between gap-md cursor-pointer">
+                <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">Xử lý hoán vị đáp án (A, B, C, D)</span>
+                <input type="checkbox" checked class="h-5 w-5 rounded-sm border-outline text-interactive focus:ring-interactive">
+              </label>
+            </div>
+
+            <!-- Nút chính -->
+            <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full inline-flex items-center justify-center gap-sm px-lg py-md min-h-[44px] rounded-md bg-primary text-on-primary hover:bg-interactive transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">fact_check</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Kiểm tra &amp; Nhập đề thi</span>
+            </button>
+          </div>
+
+          <!-- Thẻ hướng dẫn nhanh cấu trúc bộ thẻ Tags -->
+          <div class="bg-surface border border-outline-variant rounded-md p-xl shadow-sm flex flex-col gap-md">
+            <div class="flex items-center gap-sm">
+              <span class="material-symbols-outlined text-[20px] text-primary">code</span>
+              <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Cấu trúc thẻ (Tags) bắt buộc theo Mã SV</h2>
+            </div>
+            <ul class="flex flex-col gap-sm">
+              <li class="p-sm rounded-md bg-background border border-outline-variant">
+                <span class="font-label text-label-sm text-primary font-semibold block">[2386400700_Q]</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Nội dung câu hỏi và 4 đáp án (A, B, C, D)</span>
+              </li>
+              <li class="p-sm rounded-md bg-background border border-outline-variant">
+                <span class="font-label text-label-sm text-primary font-semibold block">[2386400700_ANS]</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Đáp án đúng</span>
+              </li>
+              <li class="p-sm rounded-md bg-background border border-outline-variant">
+                <span class="font-label text-label-sm text-primary font-semibold block">[2386400700_HINT]</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Gợi ý / giải thích câu trả lời</span>
+              </li>
+              <li class="p-sm rounded-md bg-background border border-outline-variant">
+                <span class="font-label text-label-sm text-primary font-semibold block">[2386400700_SHUFFLE_Q]</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Cho phép hoán vị thứ tự câu hỏi</span>
+              </li>
+              <li class="p-sm rounded-md bg-background border border-outline-variant">
+                <span class="font-label text-label-sm text-primary font-semibold block">[2386400700_SHUFFLE_A]</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Cho phép hoán vị đáp án</span>
+              </li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- Cột phải: Bảng kiểm tra hợp lệ & Báo lỗi -->
+        <section class="col-span-7 bg-surface border border-outline-variant rounded-md p-xl shadow-sm flex flex-col gap-lg" aria-label="Kết quả kiểm tra hợp lệ">
+          <div class="flex items-center justify-between gap-md">
+            <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Bảng kiểm tra hợp lệ &amp; Báo lỗi</h2>
+            <span data-component-id="badge-error" data-component-type="badge" data-component-variant="error" role="status" class="inline-flex items-center gap-xs px-md py-xs rounded-full bg-error-container text-on-error-container">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">error</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">Không hợp lệ (4 lỗi)</span>
+            </span>
+          </div>
+
+          <!-- Khung cảnh báo màu đỏ nhạt -->
+          <div role="alert" class="bg-error-container border border-error rounded-md p-lg flex items-start gap-md">
+            <span class="material-symbols-outlined text-[24px] text-on-error-container shrink-0">gpp_bad</span>
+            <div>
+              <p data-design-text-token="title-sm" class="font-title text-title-sm text-on-error-container">
+                Phát hiện 4 lỗi định dạng — Đã hủy bỏ toàn bộ, không lưu vào CSDL. Vui lòng sửa file Word và tải lên lại.
+              </p>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-error-container mt-xs">
+                Hệ thống áp dụng nguyên tắc toàn vẹn dữ liệu: tất cả 100 câu hỏi phải đạt chuẩn mới được phép lưu.
+              </p>
+            </div>
+          </div>
+
+          <!-- Danh sách chi tiết 4 lỗi -->
+          <div class="flex flex-col gap-md">
+            <div class="p-lg rounded-md border border-outline-variant bg-background flex items-start justify-between gap-md">
+              <div class="flex items-start gap-md">
+                <span class="inline-flex items-center px-sm py-xs rounded-md bg-error-container text-on-error-container font-label text-label-sm shrink-0">Lỗi #1</span>
+                <div>
+                  <p data-design-text-token="title-sm" class="font-title text-title-sm text-on-surface">Câu 104 (Part 5): Thiếu thẻ đáp án đúng [2386400700_ANS]</p>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant mt-xs">Bổ sung thẻ [2386400700_ANS] ngay sau đáp án (D) trong file Word.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="p-lg rounded-md border border-outline-variant bg-background flex items-start justify-between gap-md">
+              <div class="flex items-start gap-md">
+                <span class="inline-flex items-center px-sm py-xs rounded-md bg-error-container text-on-error-container font-label text-label-sm shrink-0">Lỗi #2</span>
+                <div>
+                  <p data-design-text-token="title-sm" class="font-title text-title-sm text-on-surface">Câu 118 (Part 5): Thiếu nội dung đáp án (D)</p>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant mt-xs">Mỗi câu hỏi TOEIC Reading bắt buộc phải có đủ 4 lựa chọn (A), (B), (C), (D).</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="p-lg rounded-md border border-outline-variant bg-background flex items-start justify-between gap-md">
+              <div class="flex items-start gap-md">
+                <span class="inline-flex items-center px-sm py-xs rounded-md bg-error-container text-on-error-container font-label text-label-sm shrink-0">Lỗi #3</span>
+                <div>
+                  <p data-design-text-token="title-sm" class="font-title text-title-sm text-on-surface">Câu 132 (Part 6): Sai số thứ tự câu hỏi (bị trùng với câu 131)</p>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant mt-xs">Kiểm tra lại đánh số liên tục từ 131 đến 134 trong đoạn văn quảng cáo.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="p-lg rounded-md border border-outline-variant bg-background flex items-start justify-between gap-md">
+              <div class="flex items-start gap-md">
+                <span class="inline-flex items-center px-sm py-xs rounded-md bg-error-container text-on-error-container font-label text-label-sm shrink-0">Lỗi #4</span>
+                <div>
+                  <p data-design-text-token="title-sm" class="font-title text-title-sm text-on-surface">Câu 155 (Part 7): Nội dung câu hỏi trùng lặp với câu 148</p>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant mt-xs">Phát hiện chuỗi văn bản giống nhau 100% giữa hai câu hỏi đọc hiểu.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hành động phía dưới -->
+          <div class="flex items-center justify-end gap-md pt-lg border-t border-outline-variant">
+            <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-sm px-lg py-md min-h-[44px] rounded-md bg-surface border border-outline-variant text-on-surface hover:bg-surface-variant transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">refresh</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Tải lại file mới</span>
+            </button>
+            <button data-component-id="button-primary-disabled" data-component-type="button" data-component-variant="primary" type="button" disabled class="inline-flex items-center justify-center gap-sm px-lg py-md min-h-[44px] rounded-md bg-neutral-container text-on-neutral-container opacity-60 cursor-not-allowed">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">save</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Lưu vào CSDL</span>
+            </button>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+
+
+</body></html>

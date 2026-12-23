@@ -1,0 +1,209 @@
+<!DOCTYPE html><html lang="vi"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Làm bài thi Part 5 — TOEIC Studio Mobile</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="68d5e344d5e7de25===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#1E3A8A',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#EFF6FF',
+        'on-primary-container': '#1E3A8A',
+        'interactive': '#2563EB',
+        'on-interactive': '#FFFFFF',
+        'interactive-container': '#EFF6FF',
+        'on-interactive-container': '#1D4ED8',
+        'success': '#10B981',
+        'on-success': '#022C22',
+        'success-solid': '#059669',
+        'on-success-solid': '#1C1C1C',
+        'success-container': '#ECFDF5',
+        'on-success-container': '#047857',
+        'warning': '#F59E0B',
+        'on-warning': '#451A03',
+        'warning-container': '#FFFBEB',
+        'on-warning-container': '#B45309',
+        'error': '#EF4444',
+        'on-error': '#3C0909',
+        'error-solid': '#DC2626',
+        'on-error-solid': '#FFFFFF',
+        'error-container': '#FEF2F2',
+        'on-error-container': '#B91C1C',
+        'neutral': '#64748B',
+        'on-neutral': '#FFFFFF',
+        'neutral-container': '#F1F5F9',
+        'on-neutral-container': '#334155',
+        'background': '#F8FAFC',
+        'on-background': '#0F172A',
+        'surface': '#FFFFFF',
+        'on-surface': '#0F172A',
+        'surface-variant': '#F1F5F9',
+        'on-surface-variant': '#475569',
+        'outline': '#94A3B8',
+        'outline-variant': '#E2E8F0',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        '2xl': '32px',
+        '3xl': '48px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'timer': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'timer-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-background text-on-background font-body min-h-screen flex flex-col">
+
+  <!-- Thanh trên cùng cố định -->
+  <header class="sticky top-0 z-20 bg-surface border-b border-outline-variant">
+    <div class="h-14 px-lg flex items-center justify-between gap-sm">
+      <a href="../mobile-home/DanhSachDeThi.html" aria-label="Thoát bài thi" class="w-10 h-10 rounded-md flex items-center justify-center text-on-surface-variant hover:bg-surface-variant">
+        <span class="material-symbols-outlined text-[22px]">close</span>
+      </a>
+
+      <div class="flex flex-col items-center">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Part 5 • Câu 101/100</span>
+        <div class="inline-flex items-center gap-xs text-primary font-timer text-timer-lg tabular-nums">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">timer</span>
+          <span>74:25</span>
+        </div>
+      </div>
+
+      <a href="../mobile-submit-modal/XacNhanNopBai.html" class="px-md py-sm min-h-[36px] rounded-md bg-primary text-on-primary font-label text-label-md flex items-center justify-center">
+        Nộp bài
+      </a>
+    </div>
+
+    <!-- Thanh tiến trình mảnh ngay bên dưới -->
+    <div class="px-lg pb-sm flex flex-col gap-xs">
+      <div class="flex items-center justify-between font-label text-label-sm text-on-surface-variant tabular-nums">
+        <span>Đã làm: 12 / 100 câu</span>
+        <span>12%</span>
+      </div>
+      <div class="h-1.5 w-full rounded-full bg-neutral-container overflow-hidden">
+        <div class="h-full bg-interactive w-[12%] rounded-full"></div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Thẻ câu hỏi chính ở giữa màn hình -->
+  <main class="flex-1 p-lg pb-24 flex flex-col justify-start gap-lg">
+    <article class="bg-surface border border-outline-variant rounded-lg p-lg shadow-sm flex flex-col gap-lg">
+      <header class="flex items-center justify-between gap-sm pb-sm border-b border-outline-variant">
+        <h1 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Câu 101</h1>
+        <button type="button" class="px-md py-xs rounded-full border border-outline-variant bg-background text-on-surface-variant font-label text-label-sm hover:bg-surface-variant">
+          Bỏ chọn
+        </button>
+      </header>
+
+      <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface leading-relaxed">
+        Ms. Durkin asked for volunteers to help _____ with the employee fitness program.
+      </p>
+
+      <!-- 4 thẻ đáp án lớn dễ chạm -->
+      <div class="flex flex-col gap-md" role="radiogroup" aria-label="Lựa chọn đáp án">
+        <button type="button" role="radio" aria-checked="false" class="w-full min-h-[52px] rounded-lg border border-outline-variant bg-surface p-md flex items-center gap-md text-left hover:border-interactive transition-colors duration-state-change">
+          <span class="w-8 h-8 rounded-full bg-surface-variant text-on-surface-variant font-label text-label-lg flex items-center justify-center shrink-0">A</span>
+          <span data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface">she</span>
+        </button>
+
+        <!-- Đáp án (B) đang được chọn -->
+        <button type="button" role="radio" aria-checked="true" class="w-full min-h-[52px] rounded-lg border-2 border-interactive bg-interactive-container p-md flex items-center gap-md text-left transition-colors duration-state-change">
+          <span class="w-8 h-8 rounded-full bg-interactive text-on-interactive font-label text-label-lg flex items-center justify-center shrink-0">B</span>
+          <span data-design-text-token="body-lg" class="font-body text-body-lg text-on-interactive-container font-semibold">her</span>
+        </button>
+
+        <button type="button" role="radio" aria-checked="false" class="w-full min-h-[52px] rounded-lg border border-outline-variant bg-surface p-md flex items-center gap-md text-left hover:border-interactive transition-colors duration-state-change">
+          <span class="w-8 h-8 rounded-full bg-surface-variant text-on-surface-variant font-label text-label-lg flex items-center justify-center shrink-0">C</span>
+          <span data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface">hers</span>
+        </button>
+
+        <button type="button" role="radio" aria-checked="false" class="w-full min-h-[52px] rounded-lg border border-outline-variant bg-surface p-md flex items-center gap-md text-left hover:border-interactive transition-colors duration-state-change">
+          <span class="w-8 h-8 rounded-full bg-surface-variant text-on-surface-variant font-label text-label-lg flex items-center justify-center shrink-0">D</span>
+          <span data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface">herself</span>
+        </button>
+      </div>
+    </article>
+  </main>
+
+  <!-- Thanh điều hướng cố định dưới cùng -->
+  <footer class="fixed bottom-0 inset-x-0 z-20 bg-surface border-t border-outline-variant px-lg py-sm flex items-center justify-between gap-sm">
+    <button type="button" class="min-h-[44px] px-md rounded-lg border border-outline-variant bg-surface text-on-surface font-label text-label-md inline-flex items-center gap-xs">
+      <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chevron_left</span>
+      <span>Câu trước</span>
+    </button>
+
+    <button type="button" class="min-h-[44px] px-md rounded-lg bg-primary-container text-on-primary-container font-label text-label-sm inline-flex items-center gap-xs tabular-nums">
+      <span class="material-symbols-outlined text-[18px]" aria-hidden="true">grid_view</span>
+      <span>Danh sách câu (12/100)</span>
+    </button>
+
+    <a href="../mobile-exam-part6/LamBaiPart6.html" class="min-h-[44px] px-md rounded-lg bg-primary text-on-primary font-label text-label-md inline-flex items-center gap-xs">
+      <span>Câu tiếp</span>
+      <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chevron_right</span>
+    </a>
+  </footer>
+
+
+
+</body></html>
